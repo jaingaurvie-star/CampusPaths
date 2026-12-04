@@ -1,0 +1,122 @@
+{
+  "landmarks": 18,
+  "paths": 28,
+  "path_types": {
+    "walk": 21,
+    "ramp": 5,
+    "stairs": 2
+  },
+  "marked_closures": 2,
+  "campus_scenarios": [
+    {
+      "scenario": "Shortest route to Library",
+      "distance_m": 296,
+      "astar_expanded": 4,
+      "dijkstra_expanded": 10,
+      "route": "Main Gate > West Junction > Central Quad > Library",
+      "path_ids": [
+        "gate-west",
+        "west-quad",
+        "front-steps"
+      ]
+    },
+    {
+      "scenario": "Step-free route to Library",
+      "distance_m": 431,
+      "astar_expanded": 9,
+      "dijkstra_expanded": 13,
+      "route": "Main Gate > West Junction > Central Quad > North Court > Garden Walk > Library",
+      "path_ids": [
+        "gate-west",
+        "west-quad",
+        "quad-north",
+        "north-garden",
+        "library-ramp"
+      ]
+    },
+    {
+      "scenario": "Library ramp closed",
+      "distance_m": 456,
+      "astar_expanded": 12,
+      "dijkstra_expanded": 13,
+      "route": "Main Gate > West Junction > Central Quad > Orchard > East Junction > Library",
+      "path_ids": [
+        "gate-west",
+        "west-quad",
+        "quad-orchard",
+        "orchard-east",
+        "east-library"
+      ]
+    },
+    {
+      "scenario": "Roof Terrace step-free",
+      "distance_m": null,
+      "astar_expanded": 17,
+      "dijkstra_expanded": 17,
+      "route": "",
+      "path_ids": []
+    },
+    {
+      "scenario": "Roof Terrace unrestricted",
+      "distance_m": 400,
+      "astar_expanded": 5,
+      "dijkstra_expanded": 14,
+      "route": "Main Gate > West Junction > Central Quad > Library > Roof Terrace",
+      "path_ids": [
+        "gate-west",
+        "west-quad",
+        "front-steps",
+        "library-roof"
+      ]
+    },
+    {
+      "scenario": "Start equals destination",
+      "distance_m": 0,
+      "astar_expanded": 1,
+      "dijkstra_expanded": 1,
+      "route": "Main Gate",
+      "path_ids": []
+    },
+    {
+      "scenario": "East sports walkway closed",
+      "distance_m": 283,
+      "astar_expanded": 4,
+      "dijkstra_expanded": 14,
+      "route": "East Junction > Health Centre > Arts Centre > Sports Centre",
+      "path_ids": [
+        "east-health",
+        "arts-health",
+        "sports-arts"
+      ]
+    }
+  ],
+  "grid_summary": [
+    {
+      "side": 20,
+      "queries": 5,
+      "nodes": 400,
+      "edges": 760,
+      "mean_astar_expanded": 177.2,
+      "mean_dijkstra_expanded": 354.0,
+      "astar_reduction_pct": 49.943502824858754
+    },
+    {
+      "side": 40,
+      "queries": 5,
+      "nodes": 1600,
+      "edges": 3120,
+      "mean_astar_expanded": 653.2,
+      "mean_dijkstra_expanded": 1399.8,
+      "astar_reduction_pct": 53.33619088441206
+    },
+    {
+      "side": 80,
+      "queries": 5,
+      "nodes": 6400,
+      "edges": 12640,
+      "mean_astar_expanded": 2648.6,
+      "mean_dijkstra_expanded": 5618.0,
+      "astar_reduction_pct": 52.85510857956568
+    }
+  ]
+}
